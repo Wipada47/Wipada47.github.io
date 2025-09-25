@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wipada Srisaart | Resume</title>
+    <style>
+        /* ตั้งค่าพื้นฐานและขนาด A4 */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        .resume-page {
+            width: 25cm;
+            /* ปรับขนาดเป็น A4 มาตรฐาน */
+            min-height: 29.7cm;
+            margin: 0 auto;
+            background: #fff;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            box-sizing: border-box;
+            page-break-after: always;
+            /* สำหรับการพิมพ์หลายหน้า */
+        }
+
+        /* ---------- ส่วนคอลัมน์ซ้าย ---------- */
+        .left {
+            width: 30%;
+            background: #0a2c3d;
+            color: #fff;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* รูปโปรไฟล์ */
+        .left img {
+            width: 100%;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        /* หัวข้อในคอลัมน์ซ้าย */
+        .left h2 {
+            font-size: 16px;
+            border-bottom: 1px solid #fff;
+            padding-bottom: 5px;
+        }
+
+        /* เพิ่มระยะห่างด้านบนของหัวข้อ SKILLS และ LANGUAGE */
+        .left h2:not(:first-of-type) {
+            margin-top: 85px;
+            /* ปรับค่าตามที่คุณต้องการ */
+        }
+
+        .left p,
+        .left li {
+            font-size: 14px;
+            margin: 6px 0;
+        }
+
+        .left ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        /* ---------- ส่วนคอลัมน์ขวา ---------- */
+        .right {
+            width: 70%;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        /* ชื่อ และตำแหน่ง */
+        .name {
+            font-size: 40px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .title {
+            font-size: 20px;
+            color: #666;
+            margin-bottom: 16px;
+        }
+
+        /* ส่วนหัวของแต่ละหัวข้อ */
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .section p {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* รายการการศึกษา / ประสบการณ์ */
+        .experience-item,
+        .edu-item {
+            margin-bottom: 40px;
+        }
+
+        .edu-item h3 {
+            margin: 0;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .edu-item span {
+            font-size: 16px;
+            color: #666;
+        }
+
+        /* การปรับปรุงสำหรับ EXPERIENCE */
+        .experience-item h3 {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .experience-item h3 span {
+            font-size: 15px;
+            color: #333;
+        }
+
+        .experience-item h3 .project-title {
+            font-weight: bold;
+        }
+
+        .experience-item ul {
+            font-size: 14px;
+            margin: 0 0 0 20px;
+            padding-left: 0;
+            line-height: 1.6;
+        }
+
+        .experience-item ul li {
+            margin-bottom: 6px;
+        }
+
+        /* สำหรับการพิมพ์โดยเฉพาะ */
+        @media print {
+            body {
+                background: none;
+            }
+
+            .resume-page {
+                box-shadow: none;
+                margin: 0;
+            }
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="resume-page">
+        <div class="left">
+            <img src="Foto Profil.png" alt="Foto Profil">
+
+            <h2>CONTACT</h2>
+            <p>064-121-4008</p>
+            <p>s6604022620271@email.kmutnb.ac.th</p>
+           
+
+            <h2>SKILLS</h2>
+            <ul>
+                <li>HTML, CSS, Node.js, Python, c#</li>
+                <li>MySQL, Requirement Gathering</li>
+                <li>Database Design, UML Diagrams</li>
+            </ul>
+
+            <h2>LANGUAGE</h2>
+            <ul>
+                <li>Thai</li>
+                <li>English</li>
+                <li>China</li>
+            </ul>
+        </div>
+
+        <div class="right">
+            <h1 class="name">WIPADA SRISAART</h1>
+            <p class="title">System Analysis and Design</p>
+
+            <div class="section">
+                <h2>ABOUT ME</h2>
+                <p>
+                    A Bachelor of Science student in Mathematics and Computer Science with a strong interest in System
+                    Analysis and Design to understand business requirements and translate them into clear technical
+                    plans. I also have a foundation in web development (HTML, CSS, JavaScript) and am looking for a
+                    System Analyst internship to develop my teamwork skills and learn real-world work processes.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>EDUCATION</h2>
+                <div class="edu-item">
+                    <h3>Bachelor of Science in Mathmatics with Computer Science</h3>
+                    <span>2022 – 2025 King Mongkut's University of Technology North Bangkok</span>
+                </div>
+                <div class="edu-item">
+                    <h3>business computer</h3>
+                    <span>2020 – 2022 Siam Business Technology College under Royal Patronage</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>EXPERIENCE</h2>
+                <div class="experience-item">
+                    <h3>
+                        <span>2025 |</span>
+                        <span class="project-title">Design and develop an online shoe store platform project</span>
+                    </h3>
+                    <ul>
+                        <li>Design and develop an online shoe store platform, covering both front-end design and
+                            back-end development.</li>
+                        <li>Design a database (Database Design) to systematically store product, user, and order history
+                            data.</li>
+                    </ul>
+                </div>
+                <div class="experience-item">
+                    <h3>
+                        <span>2023 |</span>
+                        <span class="project-title">Design and develop personal websites</span>
+                    </h3>
+                    <ul>
+                        <li>A music brand website that showcases music and content.</li>
+                        <li>Develop websites both front-end using HTML, CSS and back-end using Node.js.</li>
+                        <li>Responsible for designing the website's UI/UX to ensure a good and user-friendly experience
+                            on all devices.</li>
+                    </ul>
+                </div>
+                <div class="experience-item">
+                    <h3>
+                        <span>2022 |</span>
+                        <span class="project-title">GIZTIX Co.</span>
+                    </h3>
+                    <ul>
+                        <li>Experienced in part-time work in an administrative position, responsible for organizing and
+                            managing documents, including basic coordination both inside and outside the organization.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
